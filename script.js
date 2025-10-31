@@ -1,10 +1,7 @@
 // script.js - handles register, login, basic auth utilities and demo accounts
 
 // Demo users (will be created in localStorage on first run)
-const demoUsers = [
-  { email: "staff@krmu.com", password: "staff123", role: "staff", firstname: "Staff", lastname: "KRMU" },
-  { email: "customer@krmu.com", password: "cust123", role: "customer", firstname: "Customer", lastname: "KRMU" }
-];
+const demoUsers = [];
 
 function ensureDemoUsers() {
   const users = JSON.parse(localStorage.getItem('users')) || [];
