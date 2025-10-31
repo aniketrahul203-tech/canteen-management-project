@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Staff Dashboard - KRMU Canteen</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container-menu">
+    <div class="top-bar">
+      <h2>📦 Customer Orders</h2>
+      <div class="top-actions">
+        <button class="btn small" onclick="window.location.href='managemenu.html'">Manage Menu</button>
+        <button class="btn logout" onclick="logout()">Logout</button>
+      </div>
+    </div>
+    <div id="ordersList" class="cart-items"></div>
+  </div>
+
+  <script src="staffmenu.js"></script>
+</body>
+</html>
